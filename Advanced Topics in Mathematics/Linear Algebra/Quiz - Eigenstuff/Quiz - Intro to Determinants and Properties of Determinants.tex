@@ -1,0 +1,62 @@
+\documentclass[11pt,answers]{exam} %noanswers
+\usepackage{multicol}
+\usepackage[usenames]{color} %used for font color
+\usepackage{amssymb} %maths
+\usepackage{amsmath} %maths
+\usepackage[utf8]{inputenc} %useful to type directly diacritic characters
+\usepackage{siunitx}
+\usepackage{mathtools}
+\usepackage{float}
+\usepackage[version=4]{mhchem}
+\newcommand{\qtty}[2]{\left(\qty{#1}{#2}\right)}
+\sisetup{display-per-mode = symbol }
+\sisetup{inter-unit-product = \ensuremath { { } \cdot { } } }
+\usepackage[letterpaper, total={7in, 10in}]{geometry}
+\usepackage{graphicx} % Required for inserting images
+\renewcommand{\epsilon}{\varepsilon}
+\renewcommand{\vec}[1]{\mathbf{#1}}
+\newcommand{\mat}[1]{\begin{bmatrix*}[r] #1 \end{bmatrix*}}
+\newcommand{\dett}[1]{\begin{vmatrix*}[r] #1 \end{vmatrix*}}
+\newcommand{\R}[1]{\mathbb{R}^{#1}}
+
+\begin{document}
+\flushleft
+Name:\ \makebox[4in]{\hrulefill} \hspace{1in} Date:\ \makebox[1in]{\hrulefill}
+\begin{center}
+    \textbf{Eigenstuff Quiz}
+\end{center}
+
+\textbf{Instructions:} Show enough work that makes your processes easily understood. You may use a calculator or Desmos to check any work but show any mathematical steps on paper.
+\begin{questions}
+    
+    \question \textbf{Multiple Choice} Suppose a $5 \times 8$ matrix A has a null space of dimension 5. What is the rank of matrix $A$? \newline
+    \begin{oneparchoices}
+        \choice 1
+        \choice 3
+        \choice 5
+        \choice 8
+        \choice 11
+    \end{oneparchoices}
+
+    \question Let $A = \mat{1 & -2 & 0 & 3 \\ 2 & -4 & 1 & 9 \\ -1 & 2 & 1 & 0}$.
+    \begin{parts}
+        \part Find a basis for the null space of $A$. Then find a non-boring vector $\vec{u}\in \text{Null}(A)$ and confirm that it is.
+        \vspace{8cm}
+        \part Find a basis for the column space of $A$. Then find a non-boring vector $\vec{v}\in \text{Col}(A)$ and confirm that it is.
+    \end{parts}
+    
+    \newpage
+    \question Let $B = \left\{ \mat{1 \\ -2}, \mat{3 \\ -5}\right\}$ be a basis for $\mathbb{R}^2$. Find the vector $\vec{x}$ determined by the coordinate vector  $\left[ \vec{x} \right]_B$.
+    \vspace{12cm}
+    \question Let $B = \left\{ \mat{1 \\ 3}, \mat{2 \\ 5}\right\}$ be a basis for $\mathbb{R}^2$. Find the coordinate vector $\left[ \vec{x} \right]_B$ of $\vec{x} = \mat{4 \\ 11}$.
+    \newpage
+    %\question Find the characteristic polynomial of $A = \mat{5 & 2 \\ 3 & 1}$, expressing it in standard form.
+    %\vspace{8cm}
+    \question For the matrix $A = \mat{4 & -2 \\ 1 & 1}$, find the eigenvalues of $A$ and the eigenspace corresponding to each eigenvalue.
+    \newpage
+    \question Find an invertible matrix $P$ that diagonalizes $A = \mat{2 & 0 & 0 \\1 & 3 & 0 \\ 0 & 0 & 4}$. Then, find the diagonalized matrix $D$ that is similar to $A$.
+    \begin{solution}
+        \[ P = \mat{-1 & 0 & 0 \\ 1 & 1 & 0 \\ 0 & 0 & 1} \]
+    \end{solution}
+\end{questions}
+\end{document}

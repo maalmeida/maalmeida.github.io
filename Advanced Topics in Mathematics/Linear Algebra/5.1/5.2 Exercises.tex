@@ -1,0 +1,55 @@
+\documentclass[11pt,answers]{exam} %noanswers
+\usepackage{multicol}
+\usepackage[usenames]{color} %used for font color
+\usepackage{amssymb} %maths
+\usepackage{amsmath} %maths
+\usepackage[utf8]{inputenc} %useful to type directly diacritic characters
+\usepackage{siunitx}
+\usepackage{mathtools}
+\usepackage{float}
+\usepackage{systeme}
+\usepackage[version=4]{mhchem}
+\usepackage{listings}
+\newcommand{\qtty}[2]{\left(\qty{#1}{#2}\right)}
+\sisetup{display-per-mode = symbol }
+\sisetup{inter-unit-product = \ensuremath { { } \cdot { } } }
+\usepackage[letterpaper, total={7in, 10in}]{geometry}
+\usepackage{graphicx} % Required for inserting images
+\renewcommand{\epsilon}{\varepsilon}
+\renewcommand{\vec}[1]{\mathbf{#1}}
+\newcommand{\mat}[1]{\begin{bmatrix*}[r] #1 \end{bmatrix*}}
+\newcommand{\dett}[1]{\begin{vmatrix*}[r] #1 \end{vmatrix*}}
+\newcommand{\adj}[1]{\textrm{adj}\, #1}
+\newcommand{\R}[1]{\mathbb{R}^{#1}}
+
+\begin{document}
+\flushleft
+Name:\ \makebox[4in]{\hrulefill} \hspace{1in} Date:\ \makebox[1in]{\hrulefill}
+
+\textbf{Section 5.2 Exercises}
+
+% \begin{questions}
+% \question Is $\mat{3\\4} \in \textrm{span}\left( \mat{5 \\ 1}\right)$? Justify your answer.
+% \question Is $\mat{3\\4} \in \textrm{span}\left( \left\{ \mat{2\\1}, \mat{6 \\ 2} \right\} \right)$? Justify your answer.
+% \question Is $\mat{3\\4} \in \textrm{span}\left( \left\{ \mat{2\\1}, \mat{-2 \\2} \right\} \right)$? Justify your answer.
+% \question Is $\mat{3\\4\\5} \in \textrm{span}\left( \left\{ \mat{1\\1\\0}, \mat{0\\2\\3}, \mat{1\\1\\1}\right\}\right)$? Justify your answer.
+% \end{questions}
+
+% \begin{verbatim}
+%     text
+% \end{verbatim}
+
+\text{Find the characteristic polynomial and the eigenvalues of the matrices in Exercises 1-8.}
+\begin{questions}
+    \question $\mat{2 & 7 \\ 7 & 2}$
+    \question $\mat{5 & 3 \\ 3 & 5}$
+    \question $\mat{3 & -2 \\ 1 & -1}$
+    \question $\mat{4 & -3 \\ -4 & 2}$
+    \question $\mat{2 & 1 \\ -1 & 4}$
+    \question $\mat{1 & -4 \\ 4 & 6}$
+    \uplevel{Find t}
+    \question $\mat{4 & 3 \\ -4 & 4}$
+    \question $\mat{7 & -2 \\ 2 & 3}$
+    \uplevel{Find the characteristic polynomial and the eigenvalues of the following matrices using cofactor expansion}
+\end{questions}
+\end{document}

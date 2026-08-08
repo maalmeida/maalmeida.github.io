@@ -1,0 +1,57 @@
+\documentclass[11pt,noanswers]{exam} %noanswers
+\usepackage{multicol}
+\usepackage[usenames]{color} %used for font color
+\usepackage{amssymb} %maths
+\usepackage{amsmath} %maths
+\usepackage[utf8]{inputenc} %useful to type directly diacritic characters
+\usepackage{siunitx}
+\usepackage{mathtools}
+\usepackage{float}
+\usepackage{systeme}
+\usepackage{comment}
+\usepackage[version=4]{mhchem}
+\usepackage{listings}
+\usepackage{verbatim}
+
+\newcommand{\qtty}[2]{\left(\qty{#1}{#2}\right)}
+\sisetup{display-per-mode = symbol }
+\sisetup{inter-unit-product = \ensuremath { { } \cdot { } } }
+\usepackage[letterpaper, total={7in, 10in}]{geometry}
+\usepackage{graphicx} % Required for inserting images
+\renewcommand{\epsilon}{\varepsilon}
+\renewcommand{\vec}[1]{\mathbf{#1}}
+\newcommand{\mat}[1]{\begin{bmatrix*}[r] #1 \end{bmatrix*}}
+\newcommand{\dett}[1]{\begin{vmatrix*}[r] #1 \end{vmatrix*}}
+\newcommand{\adj}[1]{\textrm{adj}\, #1}
+\newcommand{\R}[1]{\mathbb{R}^{#1}}
+
+\begin{document}
+\flushleft
+Name:\ \makebox[4in]{\hrulefill} \hspace{1in} Date:\ \makebox[1in]{\hrulefill}  
+
+\textbf{Diagonalizing Matrices}
+
+\begin{questions}
+    % \question Find the  diagonalization of $A$ where $A = \mat{2 & 1 & 1 \\ 0 & 3 & 0 \\1 & -1 & 1}$.
+    % \begin{solution}
+    %     $P = \mat{1 & 1 & 1 \\0 & 1 & 0 \\-1 & 0 & 1}$, $D = \mat{1 & 0 & 0 \\0 & 3 & 0 \\0 & 0 & 2}$.
+    % \end{solution}
+    \question Find the diagonalization of $B$ where $B = \mat{-1 & -2 & 2 \\ 4 & 3 & -4 \\ 0 & -2 & 1}$.
+    \question Find the diagonalization of $C$ where $C = \mat{-7 & -6 & 4 \\ 5 & 2 & -6 \\ -5 & -3 & 5}$.
+    \question Find the diagonalization of $M$ where $M = \mat{9 & 0 & 0 \\ 5 & 3 & 5 \\ -11 &  0 &-2}$.
+    \question Find the diagonalization of $T$ where $T = \mat{-3 & -4 & 0 \\ 6 & 7 & 0 \\ 0 & 0 & -6}$.
+    \begin{solution} 
+        \[ \lambda_1 = 1, \vec{v}_1 = \mat{-1 \\ 1 \\ 0} 
+        \hspace{1cm} \lambda_2 = 3, \vec{v}_2 = \mat{2 \\ -3 \\ 0} 
+        \hspace{1cm} \lambda_3 = -6, \vec{v}_3 = \mat{0 \\ 0 \\ -1} \]
+        \begin{center} $D = \mat{1 & 0 & 0 \\ 0 & 3 & 0 \\ 0 & 0 & -6}$ \end{center}
+
+    \end{solution}
+
+
+
+
+\end{questions}
+
+
+\end{document}
