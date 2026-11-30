@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1796010474.46397 "/Users/marcoalmeida/Documents/GitHub/repo-cleanup/Advanced Topics in Mathematics AY26/Linear Algebra/1.1 Systems of Linear Equations/WS 1.1 Systems of Linear Equations.tex" "WS 1.1 Systems of Linear Equations.pdf" "WS 1.1 Systems of Linear Equations" 1796010476.8782 0
+["pdflatex"] 1796012884.43871 "/Users/marcoalmeida/Documents/GitHub/repo-cleanup/Advanced Topics in Mathematics AY26/Linear Algebra/1.1 Systems of Linear Equations/WS 1.1 Systems of Linear Equations.tex" "WS 1.1 Systems of Linear Equations.pdf" "WS 1.1 Systems of Linear Equations" 1796012887.44088 0
   "../almeida.sty" 1796004190.00677 1073 aec481ccab5782d9b3fe58ce4839cf0f ""
-  "/Users/marcoalmeida/Documents/GitHub/repo-cleanup/Advanced Topics in Mathematics AY26/Linear Algebra/1.1 Systems of Linear Equations/WS 1.1 Systems of Linear Equations.tex" 1796010470.433 2175 9c368b15444c07b249f86863678c2655 ""
+  "/Users/marcoalmeida/Documents/GitHub/repo-cleanup/Advanced Topics in Mathematics AY26/Linear Algebra/1.1 Systems of Linear Equations/WS 1.1 Systems of Linear Equations.tex" 1796012884.67707 2187 f5459dc5c0dd559f9bf8bff1c706bb26 ""
   "/Users/marcoalmeida/Library/texmf/tex/mystyle/almeida.sty" 1786505566.22362 463 67e7c41b3228edc57ba3c6110f93c1ba ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -235,9 +235,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1779670466 5573038 ad3e0d8c63dbec7957113a2386d66888 ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1779670540 3651076 5b69bc270588fe2e39287407e7bdc979 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "WS 1.1 Systems of Linear Equations.aux" 1796010476.77014 162 55205a9e8a8eca30d36afb389b0617bf "pdflatex"
-  "WS 1.1 Systems of Linear Equations.out" 1796010476.55497 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "WS 1.1 Systems of Linear Equations.tex" 1796010470.433 2175 9c368b15444c07b249f86863678c2655 ""
+  "WS 1.1 Systems of Linear Equations.aux" 1796012887.15417 162 55205a9e8a8eca30d36afb389b0617bf "pdflatex"
+  "WS 1.1 Systems of Linear Equations.out" 1796012886.64035 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "WS 1.1 Systems of Linear Equations.tex" 1796012884.67707 2187 f5459dc5c0dd559f9bf8bff1c706bb26 ""
   (generated)
   "WS 1.1 Systems of Linear Equations.aux"
   "WS 1.1 Systems of Linear Equations.log"
