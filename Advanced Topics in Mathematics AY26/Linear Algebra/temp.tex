@@ -1,0 +1,30 @@
+\documentclass[border=5mm,preview]{standalone}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amsmath,amssymb, mathtools}
+
+\begin{document}
+
+Evaluate \[ \int \sec^3 (x) \, dx \]
+\begin{align*}
+    \int \sec^3 (x) \, dx &= \int \sec(x) \cdot \sec^2(x) \, dx \\
+\end{align*}
+
+Let
+\begin{align*}
+    u &= \sec(x) & dv &= \sec^2(x) \, dx \\
+    du &= \sec(x) \tan(x) \, dx & v &= \tan(x)
+\end{align*}
+
+\begin{align*}
+    \therefore \int \sec^3(x) \, dx &= \sec(x) \tan(x) - \int \tan(x) \cdot \sec(x) \tan(x) \, dx \\
+    &= \sec(x) \tan(x) - \int \sec(x) \tan^2(x) \, dx \\
+    &= \sec(x) \tan(x) - \int \sec(x) (\sec^2(x) - 1) \, dx \\
+    &= \sec(x) \tan(x) - \int \sec^3(x) \, dx + \underbrace{\int \sec(x) \, dx}_{= \ln | \sec(x) + \tan(x) | + C} \\
+\end{align*}
+
+\begin{align*}
+2\int \sec^3(x) \, dx &= \sec(x) \tan(x) + \ln | \sec(x) + \tan(x) | + C \\
+\Aboxed{\int \sec^3 x \, dx &= \frac{1}{2}\left( \sec x \tan x + \ln | \sec x+ \tan x | \right) + C }
+\end{align*}
+
+\end{document}
